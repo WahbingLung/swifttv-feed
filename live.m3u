@@ -711,9 +711,9 @@ https://live2-fuyun.fjtv.net/child/hd/live.m3u8?_upt=21955de71798090063
 https://live1-fuyun.fjtv.net/xwpd/hd/live.m3u8?_upt=759083861798090055
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/福建旅游.png" group-title="福建",福建旅游
 https://live1-fuyun.fjtv.net/dspd/hd/live.m3u8?_upt=33c92fd51798090062
-#EXTINF:-1 tvg-logo="https://live.fanmingming.cn/tv/龙岩综合.png" group-title="福建",龙岩综合
+#EXTINF:-1 tvg-id="pw544627" tvg-logo="https://live.fanmingming.cn/tv/龙岩综合.png" group-title="福建",龙岩综合
 https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=811623801798090095
-#EXTINF:-1 group-title="江西",宜春新闻综合
+#EXTINF:-1 tvg-id="pw586667" group-title="江西",宜春新闻综合
 https://liveds-yc.newsyc.com/wetef/sd/live.m3u8?_upt=d92d4d661798087783
 #EXTINF:-1 group-title="江西",宜春法治·民生
 https://liveds-yc.newsyc.com/two/sd/live.m3u8?_upt=7890a99c1798087783
@@ -779,11 +779,11 @@ https://tvcdn.stream3.hndt.com/tv/5ac4f236019110000835777900000000_transios/play
 https://zhpull.dxhmt.cn/jiaozuo/29b65b69130c4ef1a3283cc7b913da05/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8D%81%E5%A0%B0%E6%96%B0%E9%97%BB.png" group-title="湖北",十堰新闻综合
 https://p8.vzan.com/slowlive/107436374931822089/live.m3u8?zbid=351104
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8D%81%E5%A0%B0%E7%BB%8F%E6%B5%8E%E6%97%85%E6%B8%B8.png" group-title="湖北",十堰经济旅游
+#EXTINF:-1 tvg-id="pw544575" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8D%81%E5%A0%B0%E7%BB%8F%E6%B5%8E%E6%97%85%E6%B8%B8.png" group-title="湖北",十堰经济旅游
 https://p8.vzan.com/slowlive/984657316521891422/live.m3u8?zbid=351104
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%8D%86%E9%97%A8%E7%A7%91%E6%95%99%E6%96%87%E6%97%85.png" group-title="湖北",荆门科教文旅
+#EXTINF:-1 tvg-id="pw544639" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%8D%86%E9%97%A8%E7%A7%91%E6%95%99%E6%96%87%E6%97%85.png" group-title="湖北",荆门科教文旅
 https://jingmen-live21.cjyun.org/10101/s10101-jmjytv.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-1e90257c8c16a64505ae51e378086271
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%9A%8F%E5%B7%9E%E7%BB%BC%E5%90%88.png" group-title="湖北",随州综合
+#EXTINF:-1 tvg-id="pw544353" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%9A%8F%E5%B7%9E%E7%BB%BC%E5%90%88.png" group-title="湖北",随州综合
 https://34766-live.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_304.m3u8?auth_key=3333682892-0-0-497cb2bef0028f8b82ffbe5fc1e09208&extra_key=MYIzMzDNkkO34SvKX01HRqWNLlIlMiozsgdPDjQWovHuYHXmqNSxD7au9VtsJAjGivdXyQSnPkh_td3o8B3b9m6609TBdzlyh1LeaB2sz--cF3LdahdXzPicDKFxyqgn5BhCKL15L61x3kKS8FWLkmo7KBjSHXicYd6lxhTiDes
 #EXTINF:-1 tvg-id="ch325" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%85%88%E9%94%8B%E4%B9%92%E7%BE%BD.png" group-title="湖南",先锋乒羽
 https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTQuMTkuMjguNTEmdGVybT00Jm1hY2lkPTE0OTkwOGJhLTI2ZWItNGNkMi05YjY3LTQxMDJkM2M1NzBjMyZxaWQ9JnJhdXRoX2VuYWJsZT1vbiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgxMTAxNjImdXVpZD0yZjk1MzM2MzlhMGE0ZjhmOTRkZjFhNzIwZTk3ZWIwOSZzPTc3OGZjZWY2ZTgxYTI3ZGE2MzIxMTBkYzI5YmI2NzcwJnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/JYKTMPP360.m3u8?sftc=v1.1.1-alpha.12ds1_vtp2&ftc=webP1
@@ -799,7 +799,7 @@ https://padhw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTQuMTkuMjguNTEmd
 https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTQuMTkuMjguNTEmdGVybT00Jm1hY2lkPThlOGEzYmZhLTIxNDItNGI3Zi04MWFiLWY0OGRiZGRjMDljNCZxaWQ9JnJhdXRoX2VuYWJsZT1vbiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgxMDkzNzAmdXVpZD1mZTJhZTdkYzc2Y2U0NzJiODZlYTAxNDg2YmU1MjdjMSZzPTRlYjkxODU3NWJjZGZhNGE1MzJkN2U2ZDM4YjliZWM0JnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/JYKTMPP360.m3u8?sftc=v1.1.1-alpha.12ds1_vtp2&ftc=webP1
 #EXTINF:-1 tvg-id="ch357" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="湖南",湖南电视剧
 https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTQuMTkuMjguNTEmdGVybT00Jm1hY2lkPTg2NmU1N2M4LTc2Y2MtNDUyZS1hNzEzLTllMDAyMDFiMWE5ZiZxaWQ9JnJhdXRoX2VuYWJsZT1vbiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgxMDkzNzAmdXVpZD00NTliYzE1OGJjYWU0YzRiODA0Yjc4NTBlMjNiOWI0ZiZzPTAxOTIwOTZmNjEyZDI1ODczOGI1MmM5ZmFmNzIyMGI5JnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/JYKTMPP360.m3u8?sftc=v1.1.1-alpha.12ds1_vtp2&ftc=webP1
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="湖南",湖南经视
+#EXTINF:-1 tvg-id="pw586678" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="湖南",湖南经视
 https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTQuMTkuMjguNTEmdGVybT00Jm1hY2lkPWMxMWRiODBjLTJjMmUtNGI4My04YjhjLWI3YTZhNDRhZDFkMiZxaWQ9JnJhdXRoX2VuYWJsZT1vbiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgxMTAxNTYmdXVpZD0zYzg0Njc5MzRkYTA0ZWViYWZlMjg2ZjM2MDM4MGY2YiZzPWU2NDY3NzVjNzU3N2JlNDRkMTkxYjlmMmJjOWQzMTBiJnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/JYKTMPP360.m3u8?sftc=v1.1.1-alpha.12ds1_vtp2&ftc=webP1
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="湖南",湖南都市
 https://padhw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTQuMTkuMjguNTEmdGVybT00Jm1hY2lkPWYzMmE0OTM4LTExZjktNGE0YS1iNThhLTg0Y2JhNTMwNzAwYiZxaWQ9JnJhdXRoX2VuYWJsZT1vbiZjZG5leF9pZD1od19waG9uZSZlcz0xNzk4MTA5MzY5JnV1aWQ9NTY3ZWExZmY0MTg2NDBlNWI0YjRjNzRlYjc0YTI2YmUmcz05YWUxZjI3Y2VjYzUwZjcwOGE5N2I1MjYxZTFjNTQ5MiZ1aWQ9Jm5kdj1wY193ZWItaW1nb3R2LXBjaDUtMS4yLjMmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8?sftc=v1.1.1-alpha.12ds1_vtp2&ftc=webP1
@@ -809,7 +809,7 @@ https://padhw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTQuMTkuMjguNTEmd
 https://live.ngcz.tv/aczxw/playlist.m3u8?auth_key=1798087779-0-0-0fc29c738a248c3fb0d88671df9842bc
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%95%BF%E6%B2%99%E6%94%BF%E6%B3%95.png" group-title="湖南",长沙政法
 https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTQuMTkuMjguNTEmdGVybT00Jm1hY2lkPTZiNjk0OGYxLWEyYWUtNDIyYi1iZWRlLTMzYmI2ODJmOThjOCZxaWQ9JnJhdXRoX2VuYWJsZT1vbiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgxMTAxNjImdXVpZD0yZmJjODM1NjQ1OTA0NTc3YTY4OGYwYWY4ODdkYmY1YiZzPWIzNjdkYzQwNTQ0MjkyNjg5NzBjYTA5Y2M2ZjQxYThlJnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/JYKTMPP360.m3u8?sftc=v1.1.1-alpha.12ds1_vtp2&ftc=webP1
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8C%97%E6%B5%B7%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="广西",北海新闻综合
+#EXTINF:-1 tvg-id="pw586629" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8C%97%E6%B5%B7%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="广西",北海新闻综合
 https://bhlive.gxbhxww.cn/live/xwzh20250801.m3u8
 #EXTINF:-1 group-title="广西",北海经济科教
 https://bhlive.gxbhxww.cn/live/kj20250526001.m3u8
